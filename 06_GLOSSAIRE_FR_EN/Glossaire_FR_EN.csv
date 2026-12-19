@@ -1,0 +1,185 @@
+﻿Thème;Français;English;Définition
+Notions de base;Projet;Project;Effort temporaire entrepris pour créer un produit, un service ou un résultat unique.
+Notions de base;Opérations;Operations;Travail continu et répétitif qui soutient l'activité courante.
+Notions de base;Programme;Program;Groupe de projets liés, gérés de façon coordonnée pour en tirer des bénéfices.
+Notions de base;Portefeuille;Portfolio;Ensemble de projets, programmes et opérations gérés pour atteindre la stratégie.
+Notions de base;Management de projet;Project management;Application de connaissances, compétences, outils et techniques pour satisfaire les exigences du projet.
+Notions de base;Élaboration progressive;Progressive elaboration;Précision progressive du plan à mesure que l'information devient disponible.
+Notions de base;Contraintes concurrentes;Competing constraints;Périmètre, qualité, délais, budget, ressources et risques, à équilibrer.
+Notions de base;Guide du corpus des connaissances en management de projet;PMBOK® Guide;Référentiel de bonnes pratiques publié par le PMI.
+Notions de base;Adaptation;Tailoring;Ajustement des processus et outils au contexte du projet.
+Notions de base;Groupes de processus;Process groups;Démarrage, Planification, Exécution, Surveillance et maîtrise, Clôture.
+Notions de base;Démarrage;Initiating;Groupe de processus qui autorise un projet ou une phase.
+Notions de base;Surveillance et maîtrise;Monitoring and Controlling;Suivi de la performance et gestion des écarts et des modifications.
+Notions de base;Domaine de connaissance;Knowledge area;Champ du management de projet (périmètre, coûts, risques…).
+Organisation;Facteurs environnementaux de l'entreprise (FEE);Enterprise Environmental Factors (EEF);Conditions hors du contrôle de l'équipe qui influencent le projet.
+Organisation;Actifs organisationnels;Organizational Process Assets (OPA);Processus, modèles et base de connaissances de l'organisation.
+Organisation;Structure fonctionnelle;Functional organization;"Organisation par métiers ; le chef de projet a peu d'autorité."
+Organisation;Matricielle faible / équilibrée / forte;Weak / Balanced / Strong matrix;Autorité du chef de projet croissante, partagée avec les responsables fonctionnels.
+Organisation;Organisation orientée projet;Projectized organization;"L'équipe est dédiée au projet ; le chef de projet a une forte autorité."
+Organisation;Coordinateur / animateur de projet;Project coordinator / expediter;Rôle de coordination à faible autorité (structure matricielle faible).
+Organisation;Bureau des projets (BdP);Project Management Office (PMO);Entité qui standardise et soutient, contrôle ou dirige les projets.
+Organisation;Commanditaire;Sponsor;Personne qui fournit les ressources et le soutien et qui autorise le projet.
+Organisation;Responsable fonctionnel;Functional manager;Responsable hiérarchique d'une unité métier.
+Organisation;Triangle des talents du PMI;PMI Talent Triangle;Management technique, leadership, management stratégique et organisationnel.
+Démarrage;Charte du projet;Project charter;Document qui autorise formellement le projet et nomme le chef de projet.
+Démarrage;Dossier d'affaires (analyse de rentabilisation);Business case;Justification économique du projet.
+Démarrage;Plan de gestion des bénéfices;Benefits management plan;Décrit comment et quand les bénéfices seront obtenus et mesurés.
+Démarrage;Étude de faisabilité;Feasibility study;Analyse qui vérifie que le projet est réalisable.
+Démarrage;Partie prenante;Stakeholder;Personne ou groupe qui influence le projet ou est influencé par lui.
+Démarrage;Registre des parties prenantes;Stakeholder register;Liste des parties prenantes avec leurs attentes, leur influence et la stratégie retenue.
+Démarrage;Matrice pouvoir / intérêt;Power / interest grid;Grille qui classe les parties prenantes pour adapter leur gestion.
+Démarrage;Matrice d'évaluation de l'engagement;Stakeholder engagement assessment matrix;Compare l'engagement actuel (C) et l'engagement souhaité (D).
+Démarrage;Hypothèse;Assumption;Élément considéré comme vrai sans preuve.
+Démarrage;Contrainte;Constraint;Facteur qui limite les options du projet.
+Démarrage;Jugement d'expert;Expert judgment;Avis fondé sur l'expertise dans un domaine.
+Équipe;Matrice des responsabilités;Responsibility Assignment Matrix (RAM);Tableau qui croise les activités et les personnes.
+Équipe;Matrice RACI;RACI chart;Réalise, Approuve, Consulté, Informé (Responsible, Accountable, Consulted, Informed).
+Équipe;Charte d'équipe;Team charter;Valeurs, accords et règles de fonctionnement de l'équipe.
+Équipe;Règles de base;Ground rules;Comportements acceptables et inacceptables au sein de l'équipe.
+Équipe;Réunion de lancement;Kick-off meeting;Réunion qui partage objectifs, rôles et règles au début du projet.
+Équipe;Équipe virtuelle;Virtual team;Équipe géographiquement dispersée qui communique par des outils numériques.
+Équipe;Hiérarchie des besoins de Maslow;Maslow's hierarchy of needs;Physiologiques, sécurité, appartenance, estime, accomplissement.
+Équipe;Motivation intrinsèque / extrinsèque;Intrinsic / extrinsic motivation;Venant de l'activité elle-même ou d'une récompense extérieure.
+Équipe;Confrontation / résolution de problème;Collaborate / Problem solving;Technique de conflit gagnant-gagnant qui traite la cause.
+Équipe;Compromis / réconcilier;Compromise / Reconcile;Chaque partie cède en partie.
+Équipe;Lissage / accommodement;Smoothing / Accommodating;Insister sur les accords et minimiser les désaccords.
+Équipe;Forcer / imposer;Forcing / Directing;Imposer une solution : gagnant-perdant.
+Équipe;Retrait / évitement;Withdrawal / Avoiding;Se retirer du conflit, ce qui le reporte.
+Équipe;Mentorat / jumelage;Mentoring / Pairing;Transfert de savoir-faire d'un expert vers un membre de l'équipe.
+Cycle de vie;Cycle de vie du projet;Project life cycle;Suite de phases du démarrage à la clôture.
+Cycle de vie;Phase;Phase;Ensemble d'activités liées qui aboutit à un ou plusieurs livrables.
+Cycle de vie;Revue de phase (point de passage);Phase gate;Décision de continuer, modifier ou arrêter en fin de phase.
+Cycle de vie;Prédictif (en cascade);Predictive (waterfall);Périmètre fixé tôt, planification détaillée en amont.
+Cycle de vie;Itératif;Iterative;Cycles répétés pour affiner la solution.
+Cycle de vie;Incrémental;Incremental;Livraisons successives de parties fonctionnelles.
+Cycle de vie;Adaptatif (agile);Adaptive (agile);Itératif et incrémental, orienté valeur client.
+Cycle de vie;Hybride;Hybrid;Combinaison d'approches prédictive et adaptative.
+Périmètre;Exigence;Requirement;Condition ou capacité que le produit ou le projet doit satisfaire.
+Périmètre;Matrice de traçabilité des exigences;Requirements traceability matrix;Relie chaque exigence à son origine et à son livrable.
+Périmètre;Contenu du projet;Project scope;Travail nécessaire pour livrer le produit.
+Périmètre;Contenu du produit;Product scope;Caractéristiques et fonctions du livrable.
+Périmètre;Énoncé du contenu du projet;Project scope statement;Description du périmètre, des livrables, des exclusions et des hypothèses.
+Périmètre;Organigramme des tâches (SDP / OTP);Work Breakdown Structure (WBS);Décomposition hiérarchique de tout le travail, orientée livrables.
+Périmètre;Dictionnaire du WBS;WBS dictionary;Description détaillée de chaque élément du WBS.
+Périmètre;Lot de travail;Work package;Niveau le plus bas du WBS.
+Périmètre;Lot de planification;Planning package;Élément du WBS dont le contenu est connu sans détail des activités.
+Périmètre;Compte de contrôle;Control account;Point de comparaison du coût, des délais et du périmètre avec la valeur acquise.
+Périmètre;Décomposition;Decomposition;Subdivision des livrables en composants plus petits.
+Périmètre;Règle des 100 %;100% rule;Le WBS couvre tout le travail et seulement le travail du projet.
+Périmètre;Référence de base du contenu;Scope baseline;Énoncé du contenu + WBS + dictionnaire du WBS.
+Périmètre;Dérive du contenu;Scope creep;Ajouts non maîtrisés au périmètre.
+Périmètre;Plaqué or;Gold plating;Ajout de fonctionnalités non demandées par le client (à éviter).
+Périmètre;Valider le périmètre;Validate scope;Acceptation formelle des livrables par le client.
+Échéancier;Activité;Activity;Élément de travail planifié de l'échéancier.
+Échéancier;Jalon;Milestone;Point ou événement significatif, de durée nulle.
+Échéancier;Échéancier;Schedule;Planning des activités avec leurs dates et leurs liens.
+Échéancier;Diagramme de réseau;Network diagram;Représentation des activités et de leurs dépendances.
+Échéancier;Méthode des antécédents;Precedence Diagramming Method (PDM);Diagramme en nœuds avec les relations FS, SS, FF et SF.
+Échéancier;Fin-début / Début-début / Fin-fin / Début-fin;Finish-to-Start / Start-to-Start / Finish-to-Finish / Start-to-Finish;Les quatre relations d'antériorité.
+Échéancier;Dépendance obligatoire / optionnelle;Mandatory / Discretionary dependency;Imposée par la nature du travail ou choisie par l'équipe.
+Échéancier;Dépendance externe / interne;External / Internal dependency;Liée à un acteur hors projet ou au travail de l'équipe.
+Échéancier;Avance / décalage;Lead / Lag;Anticipation ou attente entre deux activités liées.
+Échéancier;Chemin critique;Critical path;Chemin le plus long du réseau, à marge nulle.
+Échéancier;Marge totale;Total float (slack);Retard possible sans décaler la fin du projet.
+Échéancier;Marge libre;Free float;Retard possible sans décaler le successeur.
+Échéancier;Début / fin au plus tôt;Early start (ES) / Early finish (EF);Dates calculées par la passe avant.
+Échéancier;Début / fin au plus tard;Late start (LS) / Late finish (LF);Dates calculées par la passe arrière.
+Échéancier;Exécution accélérée;Fast tracking;Réaliser en parallèle des activités séquentielles.
+Échéancier;Compression des délais;Crashing;Ajouter des ressources pour raccourcir le chemin critique.
+Échéancier;Nivellement / lissage des ressources;Resource leveling / smoothing;Ajuster le planning selon la disponibilité des ressources.
+Échéancier;Diagramme de Gantt;Gantt chart;Barres horizontales des activités sur un axe de temps.
+Échéancier;Graphique des jalons;Milestone chart;Vue synthétique des jalons, pour la direction.
+Échéancier;Feuille de route;Roadmap;Vue d'ensemble des grandes étapes dans le temps.
+Échéancier;Graphique d'avancement;Burndown / Burnup chart;Suivi du travail restant ou réalisé (agile).
+Échéancier;Carnet de produit;Product backlog;Liste priorisée des exigences en agile.
+Estimation;Estimation par analogie;Analogous estimating;À partir de projets similaires passés (approche descendante).
+Estimation;Estimation paramétrique;Parametric estimating;Quantité × taux unitaire, à partir de données historiques.
+Estimation;Estimation ascendante;Bottom-up estimating;Cumul des estimations des lots du WBS.
+Estimation;Estimation à trois points;Three-point estimating;Optimiste, plus probable, pessimiste (triangulaire ou PERT).
+Estimation;Effort;Effort;Nombre d'unités de travail (heures-personne).
+Estimation;Durée;Duration;Nombre de périodes de travail nécessaires pour une activité.
+Estimation;Ordre de grandeur;Rough Order of Magnitude (ROM);Estimation initiale, de −25 % à +75 %.
+Estimation;Estimation définitive;Definitive estimate;Estimation précise, de −5 % à +10 %.
+Coûts;Coûts directs / indirects;Direct / Indirect costs;Propres au projet, ou partagés entre plusieurs projets.
+Coûts;Coûts fixes / variables;Fixed / Variable costs;Indépendants du volume, ou proportionnels au volume.
+Coûts;Réserve pour aléas;Contingency reserve;"Budget pour les risques identifiés ; incluse dans la référence de base."
+Coûts;Réserve pour imprévus (réserve de management);Management reserve;"Budget pour les risques inconnus ; hors référence de base."
+Coûts;Référence de base des coûts;Cost baseline;Budget approuvé et réparti dans le temps, servant à mesurer la performance.
+Coûts;Management de la valeur acquise;Earned Value Management (EVM);Mesure intégrée du périmètre, des coûts et des délais.
+Coûts;Budget à l'achèvement;Budget at Completion (BAC);Budget total prévu pour le travail.
+Coûts;Valeur planifiée;Planned Value (PV);Budget du travail prévu à date.
+Coûts;Valeur acquise;Earned Value (EV);Budget du travail réellement accompli.
+Coûts;Coût réel;Actual Cost (AC);Coût réellement engagé à date.
+Coûts;Écart de coûts / écart de délais;Cost Variance (CV) / Schedule Variance (SV);EV − AC et EV − PV.
+Coûts;Indice de performance des coûts / des délais;Cost / Schedule Performance Index (CPI / SPI);EV / AC et EV / PV.
+Coûts;Estimation à l'achèvement;Estimate at Completion (EAC);Coût total prévu, par exemple BAC / CPI.
+Coûts;Estimation pour achèvement (reste à faire);Estimate to Complete (ETC);Coût restant prévu : EAC − AC.
+Coûts;Écart à l'achèvement;Variance at Completion (VAC);BAC − EAC.
+Coûts;Indice de performance pour achever;To-Complete Performance Index (TCPI);Efficacité à atteindre sur le reste du travail.
+Qualité;Qualité;Quality;Degré auquel des caractéristiques inhérentes satisfont aux exigences.
+Qualité;Classe;Grade;Catégorie de produits de même usage aux caractéristiques différentes.
+Qualité;Exactitude / précision;Accuracy / Precision;Proximité de la valeur vraie, ou constance des mesures.
+Qualité;Coût de la qualité;Cost of Quality (CoQ);Coûts de conformité (prévention, évaluation) et de non-conformité (défaillances).
+Qualité;Coûts de prévention / d'évaluation;Prevention / Appraisal costs;Éviter les défauts, ou les détecter.
+Qualité;Défaillances internes / externes;Internal / External failure costs;Défauts trouvés par le projet, ou par le client.
+Qualité;Gérer la qualité (assurance qualité);Manage quality (Quality assurance);Vérifier que les processus permettront d'atteindre la qualité.
+Qualité;Maîtriser la qualité;Control quality;Mesurer et inspecter les livrables pour vérifier leur conformité.
+Qualité;Audit qualité;Quality audit;Examen structuré et indépendant du respect des processus.
+Qualité;Métrique qualité / tolérance;Quality metric / Tolerance;Attribut mesuré et variation acceptable.
+Qualité;Amélioration continue (PDCA);Continuous improvement (Plan-Do-Check-Act);Cycle Planifier, Dérouler, Contrôler, Agir (Shewhart et Deming).
+Qualité;Livrables vérifiés / acceptés;Verified / Accepted deliverables;Contrôlés par l'équipe, puis validés par le client.
+Intégration;Plan de management du projet;Project management plan;Ensemble des références de base et des plans subsidiaires.
+Intégration;Référence de base;Baseline;Version approuvée d'un plan, servant de base de comparaison.
+Intégration;Plan subsidiaire;Subsidiary plan;Plan de management d'un domaine (risques, qualité…).
+Intégration;Système d'information pour le management de projet;Project Management Information System (PMIS);Outils logiciels de gestion de projet.
+Approvisionnements;Analyse faire ou acheter;Make-or-buy analysis;Choix entre réaliser en interne et acheter à l'extérieur.
+Approvisionnements;Contrat à prix forfaitaire;Fixed-price contract (FFP);"Prix fixe ; le risque est pour le vendeur."
+Approvisionnements;Contrat à coûts remboursables;Cost-reimbursable contract (CPFF, CPIF);"Coûts réels plus une commission ; le risque est pour l'acheteur."
+Approvisionnements;Contrat en régie;Time and Material (T&M);"Taux horaire et matériaux remboursés ; contrat hybride."
+Approvisionnements;Énoncé des travaux;Statement of Work (SOW);Description du travail à fournir par le vendeur.
+Approvisionnements;Demande de proposition;Request for Proposal (RFP);Document d'appel d'offres envoyé aux fournisseurs.
+Approvisionnements;Plan de management des approvisionnements;Procurement management plan;Décrit comment le projet achètera biens et services.
+Risques;Risque;Risk;Événement incertain à effet positif ou négatif sur les objectifs.
+Risques;Menace / opportunité;Threat / Opportunity;Risque négatif ou positif.
+Risques;Registre des risques;Risk register;Liste des risques, de leur analyse, des réponses et des propriétaires.
+Risques;Propriétaire du risque;Risk owner;Personne chargée de suivre un risque et sa réponse.
+Risques;Structure de découpage des risques;Risk Breakdown Structure (RBS);Classement hiérarchique des sources de risque.
+Risques;Matrice probabilité-impact;Probability and impact matrix;Grille de priorisation des risques.
+Risques;Analyse qualitative / quantitative des risques;Qualitative / Quantitative risk analysis;Hiérarchisation subjective, ou analyse chiffrée de l'effet global.
+Risques;Valeur monétaire attendue;Expected Monetary Value (EMV);Probabilité × impact.
+Risques;Simulation de Monte-Carlo;Monte Carlo simulation;Simulation statistique de l'effet combiné des risques.
+Risques;Éviter / Transférer / Atténuer;Avoid / Transfer / Mitigate;Stratégies de réponse aux menaces.
+Risques;Exploiter / Partager / Améliorer;Exploit / Share / Enhance;Stratégies de réponse aux opportunités.
+Risques;Accepter / Remonter (escalader);Accept / Escalate;Stratégies communes aux menaces et aux opportunités.
+Risques;Réponse aux contingences;Contingent response strategy;Réponse déclenchée par un événement précis.
+Risques;Plan de repli;Fallback plan;Plan B si la réponse principale échoue.
+Risques;Risque résiduel / secondaire;Residual / Secondary risk;Risque restant après la réponse, ou risque créé par la réponse.
+Risques;Contournement (palliatif);Workaround;Réponse non planifiée à un problème survenu.
+Exécution & maîtrise;Problème majeur;Issue;Situation actuelle qui affecte les objectifs du projet.
+Exécution & maîtrise;Registre des problèmes majeurs;Issue log;Suivi des problèmes, de leurs responsables et de leur statut.
+Exécution & maîtrise;Demande de modification;Change request;Proposition formelle de modifier un document, un livrable ou une référence de base.
+Exécution & maîtrise;Maîtrise intégrée des modifications;Perform Integrated Change Control;Processus d'examen et de décision sur toutes les modifications.
+Exécution & maîtrise;Comité de maîtrise des modifications;Change Control Board (CCB);Groupe qui approuve ou rejette les modifications.
+Exécution & maîtrise;Journal des modifications;Change log;Liste des modifications demandées et de leur statut.
+Exécution & maîtrise;Action corrective / préventive;Corrective / Preventive action;Réaligner le travail sur le plan, ou prévenir un écart futur.
+Exécution & maîtrise;Réparation des défauts;Defect repair;Correction d'une non-conformité.
+Exécution & maîtrise;Valeur commerciale;Business value;Bénéfice net quantifiable tiré d'une activité.
+Exécution & maîtrise;Produit minimum viable;Minimum Viable Product (MVP);Plus petit ensemble de fonctionnalités jugé utilisable.
+Communication;Plan de management des communications;Communications management plan;Qui, quoi, quand, comment et par qui.
+Communication;Communication poussée / tirée / interactive;Push / Pull / Interactive communication;Envoyée, consultée à la demande, ou échangée en temps réel.
+Communication;Modèle émetteur-récepteur;Sender-receiver model;Encoder, transmettre, décoder, accuser réception, faire un retour.
+Communication;Rétroaction;Feedback;Réponse du récepteur au message.
+Communication;Bruit;Noise;Tout ce qui perturbe la transmission du message.
+Communication;Canaux de communication;Communication channels;n(n − 1)/2.
+Communication;Rapport d'avancement;Status report;Point régulier sur l'état du projet.
+Clôture & connaissances;Clore le projet ou la phase;Close project or phase;Finaliser les activités, archiver, libérer les ressources.
+Clôture & connaissances;Critères d'acceptation;Acceptance criteria;Conditions à remplir pour qu'un livrable soit accepté.
+Clôture & connaissances;Définition du fini;Definition of Done (DoD);Liste des critères pour qu'un livrable soit déclaré terminé.
+Clôture & connaissances;Leçons apprises;Lessons learned;Connaissances acquises pour améliorer les performances futures.
+Clôture & connaissances;Registre des leçons apprises;Lessons learned register;Document du projet où l'on consigne les leçons en continu.
+Clôture & connaissances;Référentiel des leçons apprises;Lessons learned repository;Base historique des leçons de l'organisation.
+Clôture & connaissances;Connaissance explicite / tacite;Explicit / Tacit knowledge;Codifiable et documentée, ou personnelle et difficile à formaliser.
+Éthique;Code de déontologie et de conduite professionnelle;Code of Ethics and Professional Conduct;Code du PMI : responsabilité, respect, équité, honnêteté.
+Éthique;Responsabilité / Respect / Équité / Honnêteté;Responsibility / Respect / Fairness / Honesty;Les quatre valeurs du code du PMI.
+Éthique;Conflit d'intérêts;Conflict of interest;"Situation où un intérêt personnel peut biaiser une décision ; il faut le divulguer."

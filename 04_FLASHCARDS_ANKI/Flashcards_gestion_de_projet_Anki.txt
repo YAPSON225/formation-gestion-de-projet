@@ -1,0 +1,79 @@
+#separator:tab
+#html:true
+#notetype:Basic
+#deck:Gestion de projet PMP
+#tags column:3
+Projet (définition PMI)	Effort <b>temporaire</b> entrepris pour créer un <b>produit, un service ou un résultat unique</b>. Il est réalisé par élaboration progressive et sous contraintes de ressources.	GestionProjet::Ch01
+Projet ou opération ?	<b>Projet</b> : temporaire et unique (ex. construire une maison).<br><b>Opération</b> : continue et répétitive (ex. une chaîne d'embouteillage).	GestionProjet::Ch01
+Programme	Groupe de projets <b>liés</b>, gérés de façon coordonnée pour obtenir des <b>bénéfices</b> qu'on n'aurait pas en les gérant séparément.	GestionProjet::Ch01
+Portefeuille	Ensemble de projets, programmes et opérations, <b>liés ou non</b>, gérés pour atteindre les <b>objectifs stratégiques</b> de l'organisation.	GestionProjet::Ch01
+Contraintes concurrentes	Périmètre, qualité, échéancier, budget, ressources et risques, à équilibrer pour <b>satisfaire le client</b>. Modifier l'une affecte les autres.	GestionProjet::Ch01
+Management ou leadership ?	<b>Management</b> : les moyens (processus, calendrier, coordination, maîtrise).<br><b>Leadership</b> : les personnes (influencer, motiver, écouter, faciliter).	GestionProjet::Ch01
+EEF : facteurs environnementaux de l'entreprise	Conditions <b>hors du contrôle</b> de l'équipe qui influencent le projet.<br>Internes : culture, structure, infrastructure.<br>Externes : lois, marché, normes, taux de change.	GestionProjet::Ch01
+OPA : actifs organisationnels	Ce que l'organisation <b>possède</b> et qui aide le projet : processus, procédures, <b>modèles</b>, et base de connaissances (<b>données historiques, leçons apprises</b>).	GestionProjet::Ch01
+Structures organisationnelles et autorité du chef de projet	Fonctionnelle : très faible<br>Matricielle faible : faible (coordinateur)<br>Matricielle équilibrée : partagée<br>Matricielle forte : moyenne à forte<br>Orientée projet : forte	GestionProjet::Ch01
+Les 3 types de PMO	<b>Support</b> : modèles et méthodes (contrôle faible)<br><b>Maîtrise</b> : conformité et audits (contrôle moyen)<br><b>Direction</b> : dirige les projets (contrôle élevé)	GestionProjet::Ch01
+Triangle des talents du PMI	1. Management technique de projet<br>2. Leadership<br>3. Management stratégique et organisationnel	GestionProjet::Ch01
+Guide PMBOK® : à quoi s'applique-t-il ?	Aux bonnes pratiques applicables à <b>la plupart des projets, la plupart du temps</b>. On les adapte à chaque projet (tailoring).	GestionProjet::Ch01
+Charte de projet	Document émis par le <b>sponsor</b> qui <b>autorise formellement</b> le projet et <b>donne autorité au chef de projet</b> sur les ressources. Ce n'est pas un contrat.	GestionProjet::Ch02
+Contenu de la charte de projet	Objet, objectifs <b>mesurables</b>, exigences de haut niveau, risque global, <b>jalons</b> récapitulatifs, budget préapprouvé, parties prenantes clés, critères d'acceptation et de sortie, chef de projet désigné et son autorité, sponsor.	GestionProjet::Ch02
+Partie prenante	Personne, groupe ou organisme qui peut influer sur le projet, être influencé par lui, ou <b>se considérer</b> comme influencé par lui.	GestionProjet::Ch02
+Matrice pouvoir / intérêt	Pouvoir élevé + intérêt élevé : <b>gérer de près</b><br>Pouvoir élevé + intérêt faible : <b>tenir satisfait</b><br>Pouvoir faible + intérêt élevé : <b>tenir informé</b><br>Pouvoir faible + intérêt faible : <b>surveiller</b>	GestionProjet::Ch02
+Matrice d'évaluation de l'engagement	5 niveaux : ignorante, réfractaire, neutre, solidaire, dominante.<br><b>C</b> = niveau actuel, <b>D</b> = niveau souhaité. On agit sur les écarts.	GestionProjet::Ch02
+Registre des parties prenantes	Il liste chaque partie prenante avec son rôle, ses attentes, son intérêt, son influence et la stratégie d'implication. On le met à jour tout au long du projet.	GestionProjet::Ch02
+Dossier d'affaires (business case)	Il justifie le projet (bénéfices, coûts, options). C'est une entrée de la charte, avec le <b>plan de gestion des bénéfices</b>.	GestionProjet::Ch02
+Matrice RACI	<b>R</b> = réalise · <b>A</b> = approuve, rend des comptes · <b>C</b> = consulté · <b>I</b> = informé.<br>Un <b>seul A</b> par activité.	GestionProjet::Ch03
+Pyramide de Maslow (de la base au sommet)	1. Physiologiques<br>2. Sécurité<br>3. Appartenance<br>4. Estime<br>5. Accomplissement de soi	GestionProjet::Ch03
+Motivation extrinsèque, intrinsèque, transcendantale	<b>Extrinsèque</b> : récompense ou sanction (besoin matériel)<br><b>Intrinsèque</b> : plaisir de l'activité (besoin de connaissance)<br><b>Transcendantale</b> : changer son entourage (besoin affectif)	GestionProjet::Ch03
+Charte d'équipe	Document créé <b>par l'équipe</b> : valeurs partagées, règles de communication, prise de décision, résolution des conflits, horaires et fréquence des réunions.	GestionProjet::Ch03
+Règles de base et normes d'équipe	Ce qui est <b>acceptable ou non</b> comme comportement. Elles fixent les attentes, réduisent la confusion et améliorent la performance.	GestionProjet::Ch03
+Code de déontologie du PMI : les 4 valeurs	<b>Responsabilité</b>, <b>Respect</b>, <b>Équité</b>, <b>Honnêteté</b>.	GestionProjet::Ch03
+Techniques de gestion des conflits	<b>Confrontation / résolution de problème</b> : gagnant-gagnant, la meilleure<br>Compromis · Lissage · Forçage (gagnant-perdant) · Retrait	GestionProjet::Ch03
+Étapes de construction d'une équipe	Constituer, négocier les accords, compréhension commune (réunion de lancement), règles de base, former, responsabiliser, soutenir les équipes virtuelles.	GestionProjet::Ch03
+Cycles de vie : prédictif, itératif, incrémental, agile	<b>Prédictif</b> : exigences fixées tôt, une livraison.<br><b>Itératif</b> : on répète jusqu'à la bonne solution.<br><b>Incrémental</b> : petites livraisons fréquentes.<br><b>Agile</b> : itératif et incrémental, pour la valeur client.	GestionProjet::Ch04
+Risque et coût des modifications au cours du projet	Le <b>risque diminue</b> au fil du projet, tandis que le <b>coût des modifications augmente</b>.	GestionProjet::Ch04
+Contenu du projet ou contenu du produit ?	<b>Contenu du projet</b> : le <b>travail</b> à effectuer.<br><b>Contenu du produit</b> : les <b>caractéristiques et fonctions</b> du livrable.	GestionProjet::Ch04
+WBS (Work Breakdown Structure)	Décomposition <b>hiérarchique</b>, orientée <b>livrables</b>, de tout le travail du projet. Elle respecte la règle des 100 %.	GestionProjet::Ch04
+Lot de travail (work package)	Le niveau <b>le plus bas</b> du WBS, où l'on estime le coût et la durée de façon fiable. Repère : entre 8 et 80 heures.	GestionProjet::Ch04
+Règle des 100 %	Le total du travail des niveaux inférieurs est égal au travail du niveau supérieur : rien d'oublié, rien de superflu.	GestionProjet::Ch04
+Référence de base du périmètre	<b>Énoncé du contenu</b> + <b>WBS</b> + <b>dictionnaire du WBS</b>. Elle ne se modifie que par la maîtrise des modifications.	GestionProjet::Ch04
+Compte de contrôle	Point de contrôle du management où le périmètre, le coût et l'échéancier sont intégrés et comparés à la <b>valeur acquise</b>.	GestionProjet::Ch04
+Types de dépendances	<b>Obligatoire</b> : contrat ou nature du travail<br><b>Optionnelle</b> : bonne pratique, modifiable<br><b>Externe</b> : acteurs hors projet<br><b>Interne</b> : au sein du projet	GestionProjet::Ch04
+Relations d'antériorité	<b>FS</b> fin-début (la plus courante) · <b>SS</b> début-début · <b>FF</b> fin-fin · <b>SF</b> début-fin (la plus rare)	GestionProjet::Ch04
+Techniques d'estimation	<b>Analogie</b> : rapide, peu précise<br><b>Paramétrique</b> : quantité × taux<br><b>Trois points</b> : O, M, P<br><b>Ascendante</b> : la plus précise, mais longue	GestionProjet::Ch04
+Formule PERT (loi bêta)	E = (O + 4M + P) / 6<br>σ = (P − O) / 6<br><i>Exemple : 3, 5 et 10 donnent 5,5</i>	GestionProjet::Ch04
+Chemin critique	Le chemin le plus <b>long</b> du réseau, qui donne la durée la plus <b>courte</b> possible du projet. Marge totale = 0.	GestionProjet::Ch04
+Marge totale ou marge libre ?	<b>Marge totale</b> = LS − ES : retard possible sans décaler la fin du projet.<br><b>Marge libre</b> = ES(successeur) − EF : retard possible sans décaler l'activité suivante.	GestionProjet::Ch04
+Fast tracking ou crashing ?	<b>Exécution accélérée</b> (fast tracking) : activités en parallèle, donc plus de risque.<br><b>Compression des délais</b> (crashing) : ajout de ressources, donc plus de coût.	GestionProjet::Ch04
+Précision des estimations	Ordre de grandeur (ROM) : <b>−25 % à +75 %</b><br>Définitive : <b>−5 % à +10 %</b>	GestionProjet::Ch04
+Réserve pour aléas ou réserve pour imprévus ?	<b>Aléas</b> (contingency) : risques connus, dans la référence de base, gérée par le chef de projet.<br><b>Imprévus</b> (management) : risques inconnus, hors référence de base, gérée par la direction.	GestionProjet::Ch04
+Valeur acquise : PV, EV, AC, BAC	<b>PV</b> : travail prévu, valorisé au budget<br><b>EV</b> : travail réalisé, valorisé au budget<br><b>AC</b> : coût réel<br><b>BAC</b> : budget total	GestionProjet::Ch04
+CV et SV	CV = EV − AC (négatif : dépassement)<br>SV = EV − PV (négatif : retard)	GestionProjet::Ch04
+CPI et SPI	CPI = EV / AC<br>SPI = EV / PV<br>Inférieur à 1 : mauvais · supérieur à 1 : bon	GestionProjet::Ch04
+EAC, ETC, VAC, TCPI	EAC = BAC / CPI (cas typique)<br>ETC = EAC − AC<br>VAC = BAC − EAC<br>TCPI = (BAC − EV) / (BAC − AC)	GestionProjet::Ch04
+Qualité ou classe ?	<b>Qualité</b> : degré de satisfaction des exigences.<br><b>Classe</b> : même usage, caractéristiques techniques différentes.<br>Une classe basse est acceptable, une qualité basse jamais.	GestionProjet::Ch04
+Coût de la qualité (CoQ)	<b>Conformité</b> : prévention (formation) et évaluation (tests, inspections).<br><b>Non-conformité</b> : défaillances internes (reprises) et externes (garantie, clients perdus).	GestionProjet::Ch04
+Principes du management moderne de la qualité	Satisfaction du client · <b>prévention plutôt qu'inspection</b> · amélioration continue (PDCA) · responsabilité de la direction · partenariat avec les fournisseurs.	GestionProjet::Ch04
+Audit qualité	Examen <b>structuré et indépendant</b> qui vérifie si les activités du projet respectent les politiques, processus et procédures.	GestionProjet::Ch04
+Types de contrats et risque	<b>Prix forfaitaire</b> : risque pour le vendeur, périmètre clair.<br><b>Coûts remboursables</b> : risque pour l'acheteur, périmètre incertain.<br><b>Régie (T&amp;M)</b> : hybride, à plafonner.	GestionProjet::Ch04
+Plan de management du projet	3 références de base (<b>périmètre, échéancier, coûts</b>) + plans subsidiaires (exigences, qualité, ressources, communication, risques, approvisionnements, parties prenantes) + plans de gestion des modifications et de la configuration.	GestionProjet::Ch04
+Risque (définition PMI)	Événement ou condition <b>incertain</b> qui, s'il se produit, a un effet <b>positif</b> (opportunité) ou <b>négatif</b> (menace) sur au moins un objectif.	GestionProjet::Ch05
+Réponses aux menaces	Remonter · <b>Éviter</b> · <b>Transférer</b> · <b>Atténuer</b> · Accepter	GestionProjet::Ch05
+Réponses aux opportunités	Remonter · <b>Exploiter</b> · <b>Partager</b> · <b>Améliorer</b> · Accepter	GestionProjet::Ch05
+Analyse qualitative ou quantitative des risques ?	<b>Qualitative</b> : probabilité × impact, subjective, toujours faite, elle hiérarchise.<br><b>Quantitative</b> : chiffrée (Monte-Carlo, EMV), coûteuse, réservée aux grands projets.	GestionProjet::Ch05
+Risque ou problème majeur ?	<b>Risque</b> : futur, positif ou négatif, dans le registre des risques.<br><b>Problème</b> : présent, toujours négatif, dans le registre des problèmes, traité par un contournement.	GestionProjet::Ch05
+Plan de repli ou contournement ?	<b>Plan de repli</b> : prévu à l'avance, si la réponse au risque échoue.<br><b>Contournement</b> : réponse non planifiée à un problème survenu.	GestionProjet::Ch05
+Valeur commerciale	Bénéfice net <b>quantifiable</b>, tangible ou intangible, tiré d'une activité : gain financier, nouveaux clients, impact social, avance technologique.	GestionProjet::Ch05
+MVP : produit minimum viable	La plus petite collection de fonctionnalités que les clients jugent <b>utilisable</b>.	GestionProjet::Ch05
+Plan de management des communications	Qui reçoit <b>quoi</b>, <b>quand</b> (à quelle fréquence), <b>comment</b> (moyen, technologie) et <b>de la part de qui</b>.	GestionProjet::Ch05
+Communication push, pull, interactive	<b>Push</b> : on envoie (e-mail, rapport).<br><b>Pull</b> : on va chercher (intranet).<br><b>Interactive</b> : échange en temps réel (réunion).	GestionProjet::Ch05
+Canaux de communication	n(n − 1) / 2<br><i>10 personnes donnent 45 canaux</i>	GestionProjet::Ch05
+Mehrabian : 7 / 38 / 55	Le message passe à 7 % par les mots, 38 % par la voix, 55 % par le visuel (corps, visage).	GestionProjet::Ch05
+Les 4 types de demandes de modification	Action <b>corrective</b> · action <b>préventive</b> · <b>réparation</b> d'un défaut · <b>mise à jour</b>	GestionProjet::Ch05
+CCB : comité de maîtrise des modifications	Groupe officiel qui <b>examine, évalue, approuve, reporte ou rejette</b> les modifications, puis enregistre et communique les décisions.	GestionProjet::Ch05
+Réflexe face à une demande de modification	La faire <b>formaliser</b>, <b>évaluer son impact</b> (périmètre, délais, coûts, qualité, risques), la soumettre au niveau de décision adéquat, puis mettre à jour les plans et communiquer.	GestionProjet::Ch05
+Connaissance explicite ou tacite ?	<b>Explicite</b> : s'écrit et se partage (documents).<br><b>Tacite</b> : personnelle (expérience) ; elle se transmet par le mentorat et l'échange.	GestionProjet::Ch05
+Registre ou référentiel des leçons apprises ?	<b>Registre</b> : document du projet, alimenté tout au long du projet.<br><b>Référentiel</b> : magasin historique de l'organisation (OPA), alimenté à la clôture.	GestionProjet::Ch05
+Clôturer un approvisionnement	Dès que les conditions du contrat sont remplies, <b>même en cours de projet</b>, pour éviter des imputations erronées.	GestionProjet::Ch05
+Activités de clôture	Acceptation formelle des livrables, archivage, mise à jour des leçons apprises, clôture des contrats, <b>libération des ressources</b>. On le fait aussi en cas d'annulation.	GestionProjet::Ch05
+Définition du fini (Definition of Done)	La liste des critères qu'un livrable doit remplir pour être considéré comme terminé et prêt à être accepté.	GestionProjet::Ch05
