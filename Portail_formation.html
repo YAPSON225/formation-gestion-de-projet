@@ -29,6 +29,15 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--red);outline-offset
 .side a:hover{background:rgba(255,255,255,.12)}
 .side a[aria-current]{background:var(--red)}
 .side a:focus-visible{outline-color:#fff;outline-offset:-3px}
+.side summary{display:flex;align-items:center;gap:12px;padding:9px 12px;margin-bottom:4px;border-radius:6px;font-weight:500;cursor:pointer;list-style:none}
+.side summary::-webkit-details-marker{display:none}
+.side summary span{flex:1}
+.side summary:hover{background:rgba(255,255,255,.12)}
+.side summary:focus-visible{outline:3px solid #fff;outline-offset:-3px}
+.side summary .i:last-child{width:16px;height:16px;transition:transform .15s}
+.side [open]>summary .i:last-child{transform:rotate(90deg)}
+.side details:not([open]):has([aria-current])>summary{background:var(--red)}
+.side details a{margin-left:34px;padding:7px 12px;font-size:14.5px}
 .side h2{border-top:1px solid rgba(255,255,255,.45);margin:20px 0 8px;padding:20px 4px 0;font-size:12px;letter-spacing:.1em;text-transform:uppercase}
 
 main,.cote{padding:24px 0 28px}
@@ -116,16 +125,14 @@ main,.cote{padding:24px 0 28px}
 .infos li{display:flex;align-items:center;gap:14px;padding:8px 4px;font-size:14px}
 .infos li+li{border-top:1px solid var(--line)}
 .infos .i{color:var(--red);width:19px;height:19px}
-.tuiles{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}
-.tuiles a{display:flex;flex-direction:column;align-items:center;gap:7px;text-align:center;text-decoration:none;font-size:12.5px;line-height:1.3;font-weight:600;border:1px solid var(--line);border-radius:8px;padding:12px 4px}
-.tuiles a:hover{border-color:var(--red);background:var(--panel)}
-.tuiles .i{color:var(--red);width:27px;height:27px}
-.formules{display:flex;align-items:center;gap:12px;background:#FBEAEA;border:1px solid #F2D3D3;border-radius:10px;padding:16px;text-decoration:none;font-size:14px}
-.formules:hover{border-color:var(--red)}
-.formules b{display:block;color:var(--red);font-size:17px}
-.formules span{flex:1}
-.formules .i{color:var(--red)}
-.formules.cours{background:var(--panel);border-color:var(--line)}
+#ressources{grid-column:1/-1;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:18px;align-items:start}
+#ressources .carte{padding-bottom:8px}
+#ressources h2{margin-bottom:4px}
+.outil{display:flex;align-items:center;gap:12px;padding:9px 6px;text-decoration:none;font-size:13.5px;line-height:1.4}
+.outil+.outil{border-top:1px solid var(--line)}
+.outil:hover{background:var(--panel)}
+.outil b{display:block;font-size:15px}
+.outil .i{color:var(--red);width:24px;height:24px}
 .dedans main{grid-column:2/-1;grid-row:1/-1}
 .retour a{font-weight:600;color:var(--red)}
 .vue h2{font-size:24px;margin:10px 0 2px}.vue h2:focus{outline:0}
@@ -219,17 +226,11 @@ footer{grid-column:2/-1;border-top:1px solid var(--line);padding:18px 0 28px;col
 <a href="#ressources"><svg class="i" aria-hidden="true"><use href="#i-livre"/></svg>Ressources</a>
 <a href="#progression"><svg class="i" aria-hidden="true"><use href="#i-barres"/></svg>Ma progression</a>
 <div class="outils"><h2>Outils pédagogiques</h2>
-<a href="#outil-fiches" title="Les 5 fiches en PDF, une par chapitre."><svg class="i" aria-hidden="true"><use href="#i-fiche"/></svg>Fiches de révision</a>
-<a href="03_QUIZ_INTERACTIF/Quiz_gestion_de_projet.html" data-voir="Quiz général" title="Toutes les questions, filtrables par chapitre."><svg class="i" aria-hidden="true"><use href="#i-quiz"/></svg>Quiz général</a>
-<a href="02_BANQUE_QUESTIONS/Banque_questions.pdf" data-voir="Banque de questions" title="Questions et corrigés expliqués, à imprimer."><svg class="i" aria-hidden="true"><use href="#i-pile"/></svg>Banque de questions</a>
-<a href="05_FICHE_FORMULES/Fiche_Formules.pdf" data-voir="Fiche formules" title="Valeur acquise, PERT, canaux de communication…"><svg class="i" aria-hidden="true"><use href="#i-formule"/></svg>Fiche formules</a>
-<a href="05_FICHE_FORMULES/Atelier_formules.html" data-voir="Atelier formules" title="Calculer, s&#x27;entraîner, choisir la bonne formule."><svg class="i" aria-hidden="true"><use href="#i-atelier"/></svg>Atelier formules</a>
-<a href="#outil-calcul" title="La valeur acquise, la méthode PERT, le chemin critique et les réserves, avec un exemple chiffré."><svg class="i" aria-hidden="true"><use href="#i-video"/></svg>Vidéos de calcul</a>
-<a href="#outil-cas" title="Un projet de A à Z : estimer, planifier, faire le point, décider."><svg class="i" aria-hidden="true"><use href="#i-cas"/></svg>Cas pratique du greffe</a>
-<a href="#outil-groupe" title="Quatre équipes, quatre projets en difficulté, une seule enveloppe."><svg class="i" aria-hidden="true"><use href="#i-groupe"/></svg>Atelier de groupe</a>
-<a href="06_GLOSSAIRE_FR_EN/Glossaire_FR_EN.pdf" data-voir="Glossaire FR / EN" title="Les termes PMBOK® en français et en anglais."><svg class="i" aria-hidden="true"><use href="#i-az"/></svg>Glossaire FR / EN</a>
-<a href="#outil-cartes" title="Les cartes à lire ici ou à importer dans Anki."><svg class="i" aria-hidden="true"><use href="#i-cartes"/></svg>Flashcards Anki</a>
-<a href="#outil-kit" title="Charte, RACI, registres, PV de clôture…"><svg class="i" aria-hidden="true"><use href="#i-kit"/></svg>Kit de modèles</a></div>
+<details name="outils"><summary><svg class="i" aria-hidden="true"><use href="#i-livre"/></svg><span>Réviser</span><svg class="i" aria-hidden="true"><use href="#i-suite"/></svg></summary><a href="#outil-fiches" title="Les 5 fiches en PDF, une par chapitre.">Fiches de révision</a><a href="06_GLOSSAIRE_FR_EN/Glossaire_FR_EN.pdf" data-voir="Glossaire FR / EN" title="Les termes PMBOK® en français et en anglais.">Glossaire FR / EN</a><a href="#outil-cartes" title="Les cartes à lire ici ou à importer dans Anki.">Flashcards Anki</a></details>
+<details name="outils"><summary><svg class="i" aria-hidden="true"><use href="#i-cible"/></svg><span>S&#x27;entraîner</span><svg class="i" aria-hidden="true"><use href="#i-suite"/></svg></summary><a href="03_QUIZ_INTERACTIF/Quiz_gestion_de_projet.html" data-voir="Quiz général" title="Toutes les questions, filtrables par chapitre.">Quiz général</a><a href="02_BANQUE_QUESTIONS/Banque_questions.pdf" data-voir="Banque de questions" title="Questions et corrigés expliqués, à imprimer.">Banque de questions</a></details>
+<details name="outils"><summary><svg class="i" aria-hidden="true"><use href="#i-atelier"/></svg><span>Calculer</span><svg class="i" aria-hidden="true"><use href="#i-suite"/></svg></summary><a href="#outil-calcul" title="La valeur acquise, la méthode PERT, le chemin critique et les réserves, avec un exemple chiffré.">Vidéos de calcul</a><a href="05_FICHE_FORMULES/Atelier_formules.html" data-voir="Atelier formules" title="Calculer, s&#x27;entraîner, choisir la bonne formule.">Atelier formules</a><a href="05_FICHE_FORMULES/Fiche_Formules.pdf" data-voir="Fiche formules" title="Valeur acquise, PERT, canaux de communication…">Fiche formules</a></details>
+<details name="outils"><summary><svg class="i" aria-hidden="true"><use href="#i-cas"/></svg><span>Mettre en pratique</span><svg class="i" aria-hidden="true"><use href="#i-suite"/></svg></summary><a href="#outil-cas" title="Un projet de A à Z : estimer, planifier, faire le point, décider.">Cas pratique du greffe</a><a href="#outil-groupe" title="Quatre équipes, quatre projets en difficulté, une seule enveloppe.">Atelier de groupe</a><a href="#outil-kit" title="Charte, RACI, registres, PV de clôture…">Kit de modèles</a></details>
+</div>
 </nav></div>
 
 <main>
@@ -456,15 +457,12 @@ footer{grid-column:2/-1;border-top:1px solid var(--line);padding:18px 0 28px;col
 <li><svg class="i" aria-hidden="true"><use href="#i-cible"/></svg>Niveau : débutant</li>
 </ul>
 </section>
-<section class="carte" id="ressources">
-<h2><svg class="i" aria-hidden="true"><use href="#i-eclair"/></svg>Accès rapide</h2>
-<div class="tuiles"><a href="#outil-fiches" title="Les 5 fiches en PDF, une par chapitre."><svg class="i" aria-hidden="true"><use href="#i-fiche"/></svg>Fiches de révision</a><a href="03_QUIZ_INTERACTIF/Quiz_gestion_de_projet.html" data-voir="Quiz général" title="Toutes les questions, filtrables par chapitre."><svg class="i" aria-hidden="true"><use href="#i-quiz"/></svg>Quiz général</a><a href="02_BANQUE_QUESTIONS/Banque_questions.pdf" data-voir="Banque de questions" title="Questions et corrigés expliqués, à imprimer."><svg class="i" aria-hidden="true"><use href="#i-pile"/></svg>Banque de questions</a><a href="06_GLOSSAIRE_FR_EN/Glossaire_FR_EN.pdf" data-voir="Glossaire FR / EN" title="Les termes PMBOK® en français et en anglais."><svg class="i" aria-hidden="true"><use href="#i-az"/></svg>Glossaire FR / EN</a><a href="#outil-cartes" title="Les cartes à lire ici ou à importer dans Anki."><svg class="i" aria-hidden="true"><use href="#i-cartes"/></svg>Flashcards Anki</a><a href="#outil-kit" title="Charte, RACI, registres, PV de clôture…"><svg class="i" aria-hidden="true"><use href="#i-kit"/></svg>Kit de modèles</a></div>
+<section id="ressources" aria-label="Outils pédagogiques">
+<section class="carte"><h2><svg class="i" aria-hidden="true"><use href="#i-livre"/></svg>Réviser</h2><a class="outil" href="#outil-fiches"><svg class="i" aria-hidden="true"><use href="#i-fiche"/></svg><span><b>Fiches de révision</b>Les 5 fiches en PDF, une par chapitre.</span></a><a class="outil" href="06_GLOSSAIRE_FR_EN/Glossaire_FR_EN.pdf" data-voir="Glossaire FR / EN"><svg class="i" aria-hidden="true"><use href="#i-az"/></svg><span><b>Glossaire FR / EN</b>Les termes PMBOK® en français et en anglais.</span></a><a class="outil" href="#outil-cartes"><svg class="i" aria-hidden="true"><use href="#i-cartes"/></svg><span><b>Flashcards Anki</b>Les cartes à lire ici ou à importer dans Anki.</span></a></section>
+<section class="carte"><h2><svg class="i" aria-hidden="true"><use href="#i-cible"/></svg>S&#x27;entraîner</h2><a class="outil" href="03_QUIZ_INTERACTIF/Quiz_gestion_de_projet.html" data-voir="Quiz général"><svg class="i" aria-hidden="true"><use href="#i-quiz"/></svg><span><b>Quiz général</b>Toutes les questions, filtrables par chapitre.</span></a><a class="outil" href="02_BANQUE_QUESTIONS/Banque_questions.pdf" data-voir="Banque de questions"><svg class="i" aria-hidden="true"><use href="#i-pile"/></svg><span><b>Banque de questions</b>Questions et corrigés expliqués, à imprimer.</span></a></section>
+<section class="carte"><h2><svg class="i" aria-hidden="true"><use href="#i-atelier"/></svg>Calculer</h2><a class="outil" href="#outil-calcul"><svg class="i" aria-hidden="true"><use href="#i-video"/></svg><span><b>Vidéos de calcul</b>La valeur acquise, la méthode PERT, le chemin critique et les réserves, avec un exemple chiffré.</span></a><a class="outil" href="05_FICHE_FORMULES/Atelier_formules.html" data-voir="Atelier formules"><svg class="i" aria-hidden="true"><use href="#i-atelier"/></svg><span><b>Atelier formules</b>Calculer, s&#x27;entraîner, choisir la bonne formule.</span></a><a class="outil" href="05_FICHE_FORMULES/Fiche_Formules.pdf" data-voir="Fiche formules"><svg class="i" aria-hidden="true"><use href="#i-formule"/></svg><span><b>Fiche formules</b>Valeur acquise, PERT, canaux de communication…</span></a></section>
+<section class="carte"><h2><svg class="i" aria-hidden="true"><use href="#i-cas"/></svg>Mettre en pratique</h2><a class="outil" href="#outil-cas"><svg class="i" aria-hidden="true"><use href="#i-cas"/></svg><span><b>Cas pratique du greffe</b>Un projet de A à Z : estimer, planifier, faire le point, décider.</span></a><a class="outil" href="#outil-groupe"><svg class="i" aria-hidden="true"><use href="#i-groupe"/></svg><span><b>Atelier de groupe</b>Quatre équipes, quatre projets en difficulté, une seule enveloppe.</span></a><a class="outil" href="#outil-kit"><svg class="i" aria-hidden="true"><use href="#i-kit"/></svg><span><b>Kit de modèles</b>Charte, RACI, registres, PV de clôture…</span></a></section>
 </section>
-<a class="formules" href="#outil-cas"><svg class="i" aria-hidden="true"><use href="#i-cas"/></svg><span><b>Cas pratique du greffe</b>Menez un projet de A à Z, de l'estimation à la décision. Corrigé fourni.</span><svg class="i" aria-hidden="true"><use href="#i-suite"/></svg></a>
-<a class="formules" href="#outil-groupe"><svg class="i" aria-hidden="true"><use href="#i-groupe"/></svg><span><b>Atelier de groupe</b>Pour animer une séance : quatre équipes, quatre projets en difficulté.</span><svg class="i" aria-hidden="true"><use href="#i-suite"/></svg></a>
-<a class="formules" href="#outil-calcul"><svg class="i" aria-hidden="true"><use href="#i-video"/></svg><span><b>Vidéos de calcul</b>La valeur acquise, la méthode PERT, le chemin critique et les réserves, en 2 minutes chacun.</span><svg class="i" aria-hidden="true"><use href="#i-suite"/></svg></a>
-<a class="formules" href="05_FICHE_FORMULES/Atelier_formules.html" data-voir="Atelier formules"><svg class="i" aria-hidden="true"><use href="#i-atelier"/></svg><span><b>Atelier formules</b>Calculez avec vos chiffres, entraînez-vous et trouvez la bonne formule.</span><svg class="i" aria-hidden="true"><use href="#i-suite"/></svg></a>
-<a class="formules" href="05_FICHE_FORMULES/Fiche_Formules.pdf" data-voir="Fiche formules"><svg class="i" aria-hidden="true"><use href="#i-formule"/></svg><span><b>Fiche formules</b>Les formules essentielles : valeur acquise, PERT, canaux de communication…</span><svg class="i" aria-hidden="true"><use href="#i-suite"/></svg></a>
 </aside>
 <footer>Réalisé à partir du support « Fondamentaux de la gestion de projet » (Africa Project Management) et du Guide PMBOK® du PMI. Usage pédagogique interne.
 La progression est enregistrée dans ce navigateur.</footer>
@@ -544,6 +542,7 @@ function aller(){
   }
   const actif = menu.find(a => a.getAttribute("href") === (f || h)) || (vue ? null : menu[0]);
   if (actif) menu.forEach(m => m === actif ? m.setAttribute("aria-current", "true") : m.removeAttribute("aria-current"));
+  const rang = actif?.closest("details"); if (rang) rang.open = true; // ouvre le sous-onglet de la page affichée
   if (vue) { scrollTo(0, 0); vue.querySelector("h2").focus({preventScroll: true}); }
   else if (!etait) clic ? document.querySelector(h).scrollIntoView() : scrollTo(0, hauteur); // retour là où on était
   clic = false;
