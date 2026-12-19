@@ -23,9 +23,9 @@ nav button.done .n{background:#00D6BE;color:var(--navy)}
 nav button.done .n::after{content:"✓"}nav button.done .n b{display:none}
 main{padding:22px 32px 60px;max-width:1200px}
 section[hidden]{display:none}
-button.btn{font:inherit;font-weight:600;cursor:pointer;border-radius:999px;border:2px solid var(--navy);background:var(--navy);color:#fff;padding:9px 22px}
-button.btn.sec{background:#fff;color:var(--navy)}
-button.btn.red{background:var(--red);border-color:var(--red)}
+.btn{text-decoration:none;font:inherit;font-weight:600;cursor:pointer;border-radius:999px;border:2px solid var(--navy);background:var(--navy);color:#fff;padding:9px 22px}
+.btn.sec{background:#fff;color:var(--navy)}
+.btn.red{background:var(--red);border-color:var(--red)}
 button:focus-visible{outline:3px solid #F79646;outline-offset:2px}
 .row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:16px}
 .muted{color:var(--grey);font-size:14px}
@@ -98,7 +98,16 @@ video{width:100%;border-radius:10px;background:#000;display:block}
 @keyframes balance{0%,100%{transform:rotate(-6deg)}50%{transform:rotate(6deg)}}
 @keyframes rampe{0%,100%{transform:translateX(-8px)}50%{transform:translateX(8px)}}
 @keyframes tremble{0%,100%{transform:translateX(0)}25%{transform:translateX(-3px) rotate(-4deg)}75%{transform:translateX(3px) rotate(4deg)}}
-@media (prefers-reduced-motion:reduce){.rapid .emo{animation:none}}
+/* Chapitre validé : la coche se dessine, quelques confettis tombent une fois */
+.fete{width:64px;height:64px;display:block;margin-bottom:10px;fill:none;stroke:#fff;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}
+.fete[hidden]{display:none}
+.fete circle{fill:var(--ok);stroke:none;transform-origin:center;animation:gonfle .35s ease-out}
+.fete path{stroke-dasharray:40;animation:trace .45s .3s ease-out backwards}
+.confetti{position:fixed;top:-24px;width:9px;height:14px;z-index:9;pointer-events:none;animation:tombe 2.4s ease-in forwards}
+@keyframes gonfle{from{transform:scale(0)}}
+@keyframes trace{from{stroke-dashoffset:40}}
+@keyframes tombe{80%{opacity:1}to{transform:translateY(102vh) rotate(var(--r));opacity:0}}
+@media (prefers-reduced-motion:reduce){.rapid .emo,.fete *{animation:none}}
 .tag{display:inline-block;font-size:12px;padding:1px 10px;border-radius:999px;background:var(--panel);color:var(--grey);font-weight:600}
 </style></head>
 <body>
@@ -279,13 +288,14 @@ video{width:100%;border-radius:10px;background:#000;display:block}
 <p class="muted">Clavier : touches <b>1 à 4</b> ou <b>A à D</b> pour répondre, <b>Entrée</b> pour continuer. <label><input type="checkbox" id="notimer"> Sans minuteur</label></p>
 </div>
 <div class="card" id="result" hidden>
+<svg class="fete" id="fete" viewBox="0 0 64 64" aria-hidden="true" hidden><circle cx="32" cy="32" r="32"/><path d="m19 33 9 9 17-19"/></svg>
 <div class="big" id="score"></div>
 <p id="verdict"></p>
 <p id="tps"></p>
 <div id="rapid"></div>
 <p class="muted" id="best"></p>
 <div id="review"></div>
-<div class="row"><button class="btn red" id="retry">Recommencer le quiz</button><button class="btn sec" id="retryKo" hidden>Refaire seulement mes erreurs</button><button class="btn sec" data-go="resume">Revoir le résumé</button></div>
+<div class="row"><button class="btn" id="retry">Recommencer le quiz</button><a class="btn" id="suite" href="../Portail_formation.html#outil-cas">Passer au cas pratique →</a><button class="btn sec" id="retryKo" hidden>Refaire seulement mes erreurs</button><button class="btn sec" data-go="resume">Revoir le résumé</button></div>
 </div>
 </section>
 </main>
@@ -376,12 +386,24 @@ function answer(i){
   $("#next").hidden = false; $("#next").textContent = cur + 1 < order.length ? "Question suivante" : "Voir mon résultat"; $("#next").focus();
 }
 $("#next").onclick = () => { if (++cur < order.length) show(); else finish(); };
+function confettis(){
+  if (matchMedia("(prefers-reduced-motion:reduce)").matches) return;
+  for (let i = 0; i < 36; i++) {
+    const c = document.createElement("i"); c.className = "confetti"; c.setAttribute("aria-hidden", "true");
+    c.style.cssText = `left:${Math.random() * 98}%;background:${["#111340", "#C00000", "#00D6BE", "#F79646"][i % 4]};--r:${Math.random() * 1440 - 720}deg;animation-delay:${Math.random() * .7}s`;
+    c.onanimationend = () => c.remove(); document.body.append(c);
+  }
+}
 function finish(){
-  const n = ans.filter(a => a.ok).length, tot = ans.length, r = n / tot;
+  const n = ans.filter(a => a.ok).length, tot = ans.length, r = n / tot, complet = tot === QS.length, valide = complet && r >= PASS;
   $("#play").hidden = true; $("#result").hidden = false; $("#prog").style.width = "100%";
   $("#score").textContent = `${n} / ${tot}`;
-  $("#verdict").textContent = r >= PASS ? "Chapitre validé : vous maîtrisez l'essentiel." : `Objectif : ${Math.ceil(PASS * tot)} bonnes réponses. Relisez le résumé puis refaites vos erreurs.`;
-  if (tot === QS.length) { st.best = Math.max(st.best || 0, n); if (r >= PASS) st.quiz = 1; save(); mark(); }
+  $("#verdict").textContent = valide ? "Chapitre validé : vous maîtrisez l'essentiel."
+    : !complet && r >= PASS ? "Erreurs corrigées." + (st.quiz ? "" : " Refaites le quiz complet pour valider le chapitre.") : `Objectif : ${Math.ceil(PASS * tot)} bonnes réponses. Relisez le résumé puis refaites vos erreurs.`;
+  if (complet) { st.best = Math.max(st.best || 0, n); if (valide) st.quiz = 1; save(); mark(); }
+  $("#fete").toggleAttribute("hidden", !valide); if (valide) confettis();
+  const [premier, second] = st.quiz ? [$("#suite"), $("#retry")] : [$("#retry"), $("#suite")]; // le bouton conseillé passe en tête, en rouge
+  premier.className = "btn red"; second.className = "btn sec"; premier.parentNode.prepend(premier);
   const t = ans.reduce((s, a) => s + a.t, 0), alloue = ans.reduce((s, a) => s + lim(QS[a.k]), 0);
   $("#tps").textContent = `Temps de réponse : ${dur(t)}` + ($("#notimer").checked ? " (sans minuteur)" : ` sur ${dur(alloue)} au total, soit ${Math.round(t / alloue * 100)} % du temps (moins = plus rapide)`);
   $("#rapid").innerHTML = $("#notimer").checked ? "" : appreciation(Math.round(t / alloue * 100), r < PASS);
