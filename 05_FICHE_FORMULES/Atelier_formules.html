@@ -399,9 +399,10 @@ const table = (cls, tetes, lignes) => `<div class="defile"><table class="${cls}"
 const place = r => `calc((100% - 8em) * ${r})`; // 8em réservés au texte écrit au bout des barres
 const barre = (nom, v, max, cls = "") => `<span>${nom}</span><div class="piste"><div class="b ${cls}" style="width:${place(v / max)}"></div><span class="v" style="left:${place(v / max)}">${fr(v, 0)}</span></div>`;
 
-/* Navigation : #calculer-evm, #calculer-pert, #calculer-cpm, #entrainer, #choisir */
+/* Navigation : #calculer-evm, #calculer-pert, #calculer-cpm, #entrainer, #entrainer-autres (sujet choisi), #choisir */
 function voir(v, c){
   if (!$(v)?.matches("main>section")) v = "calculer";
+  if (v === "entrainer" && SUJETS[c]) { $("sujet").value = c; ex = null; }
   ["calculer", "entrainer", "choisir"].forEach(s => $(s).hidden = s !== v); presse($("onglets"), "v", v);
   if (c || !$("sous").querySelector("[aria-pressed=true]")) { c = $("c-" + c) ? c : "evm"; ["evm", "pert", "cpm"].forEach(s => $("c-" + s).hidden = s !== c); presse($("sous"), "c", c); }
   if (v === "entrainer" && !ex) nouveau();
