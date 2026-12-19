@@ -79,7 +79,7 @@ details li{margin:3px 0}
 .home:hover{background:#111340}
 footer{color:var(--grey);font-size:.82rem;border-top:1px solid var(--line);margin-top:24px;padding:12px 0 24px}
 @media (max-width:640px){
-  body{font-size:15px}.card{padding:14px}#score{margin-left:0;width:100%}
+  body{font-size:15px}.card{padding:14px}.barres:not(.gantt){grid-template-columns:minmax(0,1fr);gap:0}#score{margin-left:0;width:100%}
   .lecture thead,.memo thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
   .lecture tr,.memo tr{display:block;border:1px solid var(--line);border-radius:8px;margin-bottom:8px;padding:6px 10px}
   .lecture td,.memo td,.memo td:first-child,.memo td:nth-child(2){display:block;width:auto;border:0;padding:2px 0;text-align:left;white-space:normal}
@@ -396,7 +396,8 @@ if (self !== top) document.querySelector(".home").style.display = "none"; // le 
 const presse = (groupe, cle, v) => groupe.querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", b.dataset[cle] === String(v)));
 const champ = (el, ok) => { const v = lire(el.value), bon = Number.isFinite(v) && ok(v); el.setAttribute("aria-invalid", !bon); return bon ? v : NaN; };
 const table = (cls, tetes, lignes) => `<div class="defile"><table class="${cls}"><thead><tr>${tetes.map(t => `<th${t[0] === "#" ? ' class="n"' : ""}>${t.replace("#", "")}</th>`).join("")}</tr></thead><tbody>${lignes.map(l => `<tr>${l.map((c, i) => `<td${tetes[i][0] === "#" ? ' class="n"' : ""}>${c}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;
-const barre = (nom, v, max, cls = "") => `<span>${nom}</span><div class="piste"><div class="b ${cls}" style="width:${78 * v / max}%"></div><span class="v" style="left:${78 * v / max}%">${fr(v, 0)}</span></div>`;
+const place = r => `calc((100% - 8em) * ${r})`; // 8em réservés au texte écrit au bout des barres
+const barre = (nom, v, max, cls = "") => `<span>${nom}</span><div class="piste"><div class="b ${cls}" style="width:${place(v / max)}"></div><span class="v" style="left:${place(v / max)}">${fr(v, 0)}</span></div>`;
 
 /* Navigation : #calculer-evm, #calculer-pert, #calculer-cpm, #entrainer, #choisir */
 function voir(v, c){
@@ -465,8 +466,8 @@ function calcPert(){
   });
   if (l.some(x => !x)) { $("pertR").innerHTML = '<p class="erreur">Vérifiez les cases en rouge : trois nombres positifs, du plus petit (optimiste) au plus grand (pessimiste).</p>'; return; }
   const e = l.reduce((s, x) => s + x.e, 0), v = l.reduce((s, x) => s + x.v, 0), s = Math.sqrt(v), un = l.length === 1, a = l[0];
-  const min = Math.min(e - 3 * s, 0), larg = e + 3 * s - min || 1, pc = x => 100 * (x - min) / larg * .74;
-  const iv = [[1, "68,3 %", "var(--c)"], [2, "95,5 %", "#5A63A0"], [3, "99,7 %", "var(--pale)"]].map(([k, p, c]) => `<span>${p} (± ${k}σ)</span><div class="piste"><div class="b iv" style="left:${pc(Math.max(min, e - k * s))}%;width:${Math.max(.6, pc(e + k * s) - pc(Math.max(min, e - k * s)))}%;background:${c}"></div><span class="v" style="left:${pc(e + k * s)}%">${fr(Math.max(0, e - k * s))} à ${fr(e + k * s)}</span></div>`).join("");
+  const min = Math.min(e - 3 * s, 0), larg = e + 3 * s - min || 1, pc = x => (x - min) / larg;
+  const iv = [[1, "68,3 %", "var(--c)"], [2, "95,5 %", "#5A63A0"], [3, "99,7 %", "var(--pale)"]].map(([k, p, c]) => `<span>${p} (± ${k}σ)</span><div class="piste"><div class="b iv" style="left:${place(pc(Math.max(min, e - k * s)))};width:${place(Math.max(.01, pc(e + k * s) - pc(Math.max(min, e - k * s))))};background:${c}"></div><span class="v" style="left:${place(pc(e + k * s))}">${fr(Math.max(0, e - k * s))} à ${fr(e + k * s)}</span></div>`).join("");
   const calc = un ? [
     ["Durée PERT (loi bêta)", `E = (O + 4M + P) / 6 = (${fr(a.o)} + ${fr(4 * a.m)} + ${fr(a.p)}) / 6`, fr(e), "La durée à retenir"],
     ["Écart-type", `σ = (P − O) / 6 = (${fr(a.p)} − ${fr(a.o)}) / 6`, fr(s), "L'incertitude autour de cette durée"],
