@@ -88,6 +88,12 @@ select,input{font-family:inherit;color:inherit;border:1px solid var(--line)}
 <a class="home" href="../Portail_formation.html"><span class="ar" aria-hidden="true">←</span><span>Retour au portail<span class="long"> de la formation</span></span></a>
 
 <section id="setup" class="card">
+<div id="suivi" hidden>
+<h2>Mes résultats</h2>
+<div id="seances"></div>
+<div class="row"><button type="button" id="revoir"></button></div>
+<p class="muted" id="suiviTxt"></p>
+</div>
 <h2>Paramètres du quiz</h2>
 <fieldset><legend>Chapitres</legend><div id="chaps"></div>
 <div class="row"><button type="button" class="sec" id="allCh">Tout cocher</button><button type="button" class="sec" id="noCh">Tout décocher</button></div></fieldset>
@@ -144,6 +150,22 @@ let lastCfg = null;
 
 QUESTIONS.forEach((q, i) => q.id = i);
 
+/* Résultats gardés dans ce navigateur. h : séances [date, mode, bonnes réponses, questions] ; r : énoncés des questions ratées */
+const CLE = "gp-quiz", ENONCES = new Set(QUESTIONS.map(q => q.q));
+const lis = () => { let s; try { s = JSON.parse(localStorage.getItem(CLE)); } catch (e) {} return { h: s?.h || [], r: (s?.r || []).filter(t => ENONCES.has(t)) }; };
+const garde = s => { try { localStorage.setItem(CLE, JSON.stringify(s)); } catch (e) {} }; // stockage refusé : le quiz marche sans mémoire
+const ratees = () => { const r = new Set(lis().r); return QUESTIONS.filter(q => r.has(q.q)); };
+function suivi() {
+  const h = lis().h.slice(-5).reverse(), n = ratees().length;
+  $("suivi").hidden = !h.length && !n;
+  $("seances").innerHTML = !h.length ? "" : "<table><tr><th>Date</th><th>Séance</th><th>Score</th></tr>" + h.map(([d, m, b, t]) =>
+    `<tr><td>${new Date(d).toLocaleDateString("fr-FR")}</td><td>${esc(m)}</td><td>${+b} / ${+t}, soit <b>${Math.round(b / t * 100)} %</b></td></tr>`).join("") + "</table>";
+  $("revoir").hidden = !n;
+  $("revoir").textContent = n > 1 ? `Revoir mes ${n} questions ratées` : "Revoir ma question ratée";
+  $("suiviTxt").textContent = (n ? "Une question sort de la liste dès que vous y répondez juste. " : "Aucune question à revoir. ") +
+    "Ces résultats sont gardés dans ce navigateur, sur cet appareil.";
+}
+
 // --- Paramètres ---
 $("chaps").innerHTML = Object.entries(CHAPTERS).map(([n, t]) => {
   const c = QUESTIONS.filter(q => q.ch == n).length;
@@ -160,6 +182,8 @@ $("noCh").onclick = () => { document.querySelectorAll(".ch").forEach(c => c.chec
 document.querySelectorAll("[name=mode]").forEach(r => r.addEventListener("change", () => { $("teamBox").hidden = mode() !== "group"; }));
 const mode = () => document.querySelector("[name=mode]:checked").value;
 refreshAvail();
+suivi();
+addEventListener("storage", suivi); // progression effacée depuis le portail
 
 function shuffle(a) { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
 
@@ -175,6 +199,8 @@ $("start").onclick = () => {
   lastCfg = { mode: mode(), nb, teams, timed: $("timed").checked };
   begin(shuffle(p.slice()).slice(0, nb || p.length), lastCfg);
 };
+
+$("revoir").onclick = () => begin(shuffle(ratees()), { mode: "train", rev: true, nb: 0, teams: [], timed: $("timed").checked });
 
 function begin(list, cfg) {
   S = { list: list.map(mix), cfg, i: 0, answers: [], start: Date.now(), team: Object.fromEntries(cfg.teams.map(t => [t, 0])), answered: false };
@@ -269,6 +295,7 @@ function record(k) {
   const q = S.list[S.i];
   S.answers.push({ q, k, ok: k === q.a, t: spent() });
   S.answered = true;
+  const s = lis(); s.r = s.r.filter(t => t !== q.q); if (k !== q.a) s.r.push(q.q); garde(s);
 }
 
 function reveal(k) {
@@ -321,6 +348,9 @@ function finish() {
   // En mode Groupe, le score n'est pas individuel : pas de nuance
   const tps = !n ? "" : `<p>Temps de réponse : <b>${dur(t)}</b>` + (S.cfg.timed ? ` sur ${dur(alloue)} au total, soit <b>${pctT} %</b> du temps (moins = plus rapide)` : " (sans minuteur)") + `.</p>` +
     (S.cfg.timed ? appreciation(pctT, S.cfg.mode !== "group" && good / n < 0.7) : "");
+  if (S.cfg.mode !== "group" && n) {
+    const s = lis(); s.h = [...s.h, [Date.now(), S.cfg.rev ? "Questions ratées" : S.cfg.mode === "exam" ? "Examen" : "Entraînement", good, n]].slice(-20); garde(s); suivi();
+  }
   let html = "";
   if (S.cfg.mode === "group") {
     const rank = Object.entries(S.team).sort((a, b) => b[1] - a[1]);
@@ -344,16 +374,16 @@ function finish() {
   $("hdr").textContent = "Quiz terminé";
 }
 
-$("retryWrong").onclick = () => begin(shuffle(S.answers.filter(a => !a.ok).map(a => a.q)), S.cfg);
+$("retryWrong").onclick = () => begin(shuffle(S.answers.filter(a => !a.ok).map(a => a.q)), { ...S.cfg, rev: true });
 $("again").onclick = () => $("start").onclick();
-$("home").onclick = () => { document.body.classList.remove("group"); show("setup"); $("hdr").textContent = ""; };
+$("home").onclick = () => { suivi(); document.body.classList.remove("group"); show("setup"); $("hdr").textContent = ""; };
 
 const enCours = () => !!S && S.answers.length > 0 && !$("play").hidden;
 /* Confirmation avant de quitter un quiz commencé (au moins une réponse, résultat pas encore affiché) */
 let quitte = false;
 document.querySelector("a.home").addEventListener("click", e => {
   if (!enCours()) return;
-  if (confirm("Quitter le quiz en cours ? Vos réponses seront perdues.")) quitte = true; else e.preventDefault();
+  if (confirm("Quitter le quiz en cours ? Le score de cette séance ne sera pas gardé.")) quitte = true; else e.preventDefault();
 });
 addEventListener("beforeunload", e => { if (enCours() && !quitte) { e.preventDefault(); e.returnValue = ""; } });
 
