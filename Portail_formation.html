@@ -659,7 +659,8 @@ function aller(){
       cadre = document.createElement("iframe"); cadre.title = DOCS.get(f); cadre.dataset.f = f; cadre.src = lien; $("cadre").append(cadre);
     } else if (lien !== f) cadre.src = lien; // déjà ouvert : va seulement à la partie demandée
   }
-  const actif = menu.find(a => a.getAttribute("href") === (f || h)) || (vue ? null : menu[0]);
+  const page = [...document.querySelectorAll(".vue a[data-voir]")].find(a => a.getAttribute("href") === f)?.closest(".vue").id; // document rangé dans la page d'un outil
+  const actif = menu.find(a => a.getAttribute("href") === (f || h)) || menu.find(a => a.getAttribute("href") === "#" + page) || (vue ? null : menu[0]);
   if (actif) menu.forEach(m => m === actif ? m.setAttribute("aria-current", "true") : m.removeAttribute("aria-current"));
   const rang = actif?.closest("details"); if (rang) rang.open = true; // ouvre le sous-onglet de la page affichée
   if (vue) { scrollTo(0, 0); vue.querySelector("h2").focus({preventScroll: true}); }
