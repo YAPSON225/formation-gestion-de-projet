@@ -2,7 +2,10 @@
 
 Portail en ligne : https://yapson225.github.io/formation-gestion-de-projet/
 
-5 chapitres (vidéo, résumé, quiz), fiches de révision, banque de questions, fiche et atelier de formules, vidéos de calcul avec transcription cliquable sur la valeur acquise, la méthode PERT, le chemin critique et les réserves, glossaire FR/EN, cartes de révision à trier (aussi au format Anki), quiz général avec suivi des questions ratées et examen blanc, bilan personnel à imprimer, kit de 19 modèles, parcours « Mon premier projet » en 9 étapes, cas pratique avec corrigé et fiches pour un atelier de groupe.
+5 chapitres (vidéo, résumé, quiz), fiches de révision, banque de questions, fiche et atelier de formules, vidéos de calcul avec transcription cliquable sur la valeur acquise, la méthode PERT, le chemin critique et les réserves, glossaire FR/EN, cartes de révision à trier (aussi au format Anki), quiz général avec suivi des questions ratées et examen blanc, bilan personnel à imprimer, kit de 19 modèles, parcours « Mon premier projet » en 9 étapes, cas pratique avec corrigé, fiches pour un atelier de groupe, et guide PM² en français.
 
 Réalisé à partir du support « Fondamentaux de la gestion de projet » (Africa Project Management) et du Guide PMBOK® du PMI. Le support (200 pages, version corrigée) est inclus : il reste la propriété d'Africa Project Management et ses mentions sont conservées. Usage pédagogique.
+
+Le guide PM² 3.1 (dossier `11_GUIDE_PM2`) est reproduit sans modification : © Union européenne, 2025, licence [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.fr). L'Union européenne n'a ni validé ni soutenu ce portail.
+
 PMBOK, PMP et CAPM sont des marques du Project Management Institute, Inc.
