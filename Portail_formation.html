@@ -644,7 +644,8 @@ document.querySelectorAll(".duo").forEach(d => { // transcription : un clic mèn
 });
 function aller(){
   const h = location.hash, lien = h.startsWith("#voir=") ? h.slice(6) : "", f = lien.split("#")[0];
-  const vue = DOCS.has(f) ? $("lecteur") : h.startsWith("#outil-") ? $(h.slice(1)) : null, etait = !$("accueil").hidden;
+  const film = [...tuiles].find(b => "#" + b.getAttribute("aria-controls") === h); // #calcul02-pert : ouvre la page de cette vidéo, puis la vidéo (liens des chapitres)
+  const vue = DOCS.has(f) ? $("lecteur") : h.startsWith("#outil-") ? $(h.slice(1)) : film ? film.closest(".vue") : null, etait = !$("accueil").hidden;
   document.body.classList.toggle("dedans", !!vue);
   $("accueil").hidden = cote.hidden = pied.hidden = !!vue;
   document.querySelectorAll(".vue").forEach(v => v.hidden = v !== vue);
@@ -661,10 +662,10 @@ function aller(){
     } else if (lien !== f) cadre.src = lien; // déjà ouvert : va seulement à la partie demandée
   }
   const page = [...document.querySelectorAll(".vue a[data-voir]")].find(a => a.getAttribute("href") === f)?.closest(".vue").id; // document rangé dans la page d'un outil
-  const actif = menu.find(a => a.getAttribute("href") === (f || h)) || menu.find(a => a.getAttribute("href") === "#" + page) || (vue ? null : menu[0]);
+  const actif = menu.find(a => a.getAttribute("href") === (f || h)) || menu.find(a => a.getAttribute("href") === "#" + page) || (film && menu.find(a => a.getAttribute("href") === "#" + vue.id)) || (vue ? null : menu[0]);
   if (actif) menu.forEach(m => m === actif ? m.setAttribute("aria-current", "true") : m.removeAttribute("aria-current"));
   const rang = actif?.closest("details"); if (rang) rang.open = true; // ouvre le sous-onglet de la page affichée
-  if (vue) { scrollTo(0, 0); vue.querySelector("h2").focus({preventScroll: true}); }
+  if (vue) { scrollTo(0, 0); vue.querySelector("h2").focus({preventScroll: true}); film?.click(); }
   else if (!etait) clic ? document.querySelector(h).scrollIntoView() : scrollTo(0, hauteur); // retour là où on était
   clic = false;
 }
